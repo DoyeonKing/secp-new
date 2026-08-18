@@ -255,37 +255,37 @@
       <self_collide>false</self_collide>
     </model>
     <include>
-      <uri>file:///home/xiaojindaodao/ros2-nav-learning/ign_models/OfficeChairGrey</uri>
+      <uri>file:///home/xiaojindaodao/secp-new/robot/sim/ign_models/OfficeChairGrey</uri>
       <name>OfficeChairGrey</name>
       <pose>3 -1 0 0 -0 0</pose>
     </include>
     <include>
-      <uri>file:///home/xiaojindaodao/ros2-nav-learning/ign_models/Office Desk</uri>
+      <uri>file:///home/xiaojindaodao/secp-new/robot/sim/ign_models/Office Desk</uri>
       <name>Desk</name>
       <pose>3.5 -2 0 0 -0 1.57</pose>
     </include>
     <include>
-      <uri>file:///home/xiaojindaodao/ros2-nav-learning/ign_models/Bed</uri>
+      <uri>file:///home/xiaojindaodao/secp-new/robot/sim/ign_models/Bed</uri>
       <name>Bed</name>
       <pose>0 1.16255 0 0 -0 0</pose>
     </include>
     <include>
-      <uri>file:///home/xiaojindaodao/ros2-nav-learning/ign_models/Refrigerator</uri>
+      <uri>file:///home/xiaojindaodao/secp-new/robot/sim/ign_models/Refrigerator</uri>
       <name>Fridge</name>
       <pose>-4.44071 1.57389 0 0 -0 0</pose>
     </include>
     <include>
-      <uri>file:///home/xiaojindaodao/ros2-nav-learning/ign_models/tv_65in_emissive</uri>
+      <uri>file:///home/xiaojindaodao/secp-new/robot/sim/ign_models/tv_65in_emissive</uri>
       <name>tv_65in_emissive</name>
       <pose>0.11809 -2.3 0.5 0 -0 1.57</pose>
     </include>
     <include>
-      <uri>file:///home/xiaojindaodao/ros2-nav-learning/ign_models/Vanity</uri>
+      <uri>file:///home/xiaojindaodao/secp-new/robot/sim/ign_models/Vanity</uri>
       <name>Vanity</name>
       <pose>-4.44512 -1.55849 0 0 -0 1.5952</pose>
     </include>
     <include>
-      <uri>file:///home/xiaojindaodao/ros2-nav-learning/ign_models/shelf</uri>
+      <uri>file:///home/xiaojindaodao/secp-new/robot/sim/ign_models/shelf</uri>
       <name>shelf</name>
       <pose>-2.65768 1.01827 0 0 -0 1.57</pose>
     </include>

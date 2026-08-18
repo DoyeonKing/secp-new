@@ -30,7 +30,7 @@ def generate_launch_description():
     pkg_nav2_bringup = get_package_share_directory('nav2_bringup')
 
     # 2. 地图和参数文件绝对路径
-    map_file = '/home/xiaojindaodao/ros2-nav-learning/maps/house_map.yaml'
+    map_file = '/home/xiaojindaodao/secp-new/robot/sim/maps/house_map.yaml'
     params_file = os.path.join(pkg_mycar_nav2, 'config', 'nav2_params_amcl.yaml')
 
     # 3. 包含nav2官方总开关 launch，把三样东西传进去
