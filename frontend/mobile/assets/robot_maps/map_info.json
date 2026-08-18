@@ -1,0 +1,15 @@
+{
+  "mapName": "yahboomcar",
+  "imageAsset": "assets/robot_maps/yahboomcar.png",
+  "imageFile": "yahboomcar.png",
+  "width": 864,
+  "height": 896,
+  "imageHeight": 896,
+  "resolution": 0.05,
+  "origin": [
+    -22.8,
+    -22.8,
+    0.0
+  ],
+  "frameId": "map"
+}
