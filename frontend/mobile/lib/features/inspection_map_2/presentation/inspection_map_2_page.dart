@@ -72,7 +72,7 @@ class _InspectionMap2PageState extends State<InspectionMap2Page> {
     _rosClient = widget.rosClient ?? RosbridgeNavigationClient();
     _urlController = TextEditingController(text: widget.initialUrl);
     _controller = RoundTripNavigationController(
-      poseMaxAge: const Duration(days: 1),
+      poseMaxAge: const Duration(seconds: 2),
       publishGoal: (pose) => _rosClient.publishGoalPose(
         x: pose.x,
         y: pose.y,

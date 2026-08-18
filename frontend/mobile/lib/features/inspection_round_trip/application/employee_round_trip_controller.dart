@@ -14,7 +14,7 @@ class EmployeeRoundTripController extends ChangeNotifier {
   EmployeeRoundTripController({
     required EmployeeRoundTripCommandGateway commandGateway,
     DateTime Function()? now,
-    this.poseMaxAge = const Duration(days: 1),
+    this.poseMaxAge = const Duration(seconds: 2),
     this.autoReturnDelay = const Duration(seconds: 2),
     this.backendPollInterval = const Duration(seconds: 2),
   })  : _commandGateway = commandGateway,
